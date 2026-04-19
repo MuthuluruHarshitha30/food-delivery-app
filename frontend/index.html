@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy | Food Delivery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i> Yummy
+        </div>
+        <div class="nav-links">
+            <a href="#menu">Menu</a>
+            <div class="cart-icon" id="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Delicious Food,<br>Delivered To You</h1>
+            <p>Choose from our diverse menu featuring a delectable array of dishes crafted with the finest ingredients.
+            </p>
+            <a href="#menu" class="btn btn-primary">Order Now</a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <main class="container" id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="menu-grid" id="menu-grid">
+            <!-- Menu items will be injected here by JS -->
+            <div class="loader">Loading menu...</div>
+        </div>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-btn" id="close-cart"><i class="fa-solid fa-times"></i></button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be injected here by JS -->
+            <div class="empty-cart-msg">Your cart is empty.</div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn" disabled>Place Order</button>
+        </div>
+    </aside>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast"></div>
+
+    <footer>
+        <p>&copy; 2026 Yummy Food Delivery. All rights reserved. <br> Powered by Node.js & MongoDB</p>
+    </footer>
+
+    <!-- Razorpay strictly goes first, then your custom script -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
